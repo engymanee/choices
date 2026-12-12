@@ -225,3 +225,12 @@ figure img{border-radius:16px;box-shadow:0 10px 30px rgba(29,38,32,.10)}
 .refs{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px}
 footer{padding:40px 0 60px;color:var(--muted);font-size:15px}
 @media (max-width:700px){.toc{border-radius:14px;margin-top:-20px}}
+/* compact tree story */
+.timeline.compact li{padding-bottom:22px}
+.timeline.compact h4{font:500 21px 'Fraunces',serif;margin:0 0 4px}
+.timeline.compact p{margin:0 0 10px;font-size:16.5px}
+.timeline.compact .row{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,220px));gap:14px}
+.timeline.compact figure{margin:0}
+.timeline.compact img{height:170px;object-fit:contain;background:#fff;padding:6px}
+.timeline.compact figcaption{font-size:13.5px;margin-top:4px}
+.pair figure img{max-height:340px;object-fit:cover}
