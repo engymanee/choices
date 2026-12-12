@@ -81,3 +81,18 @@
     card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}});
   });
 })();
+// navigation helpers
+(function(){
+  var bar=document.querySelector('.progress'),top=document.querySelector('.totop');
+  function onScroll(){var h=document.documentElement,max=h.scrollHeight-h.clientHeight;if(bar)bar.style.width=(max>0?h.scrollTop/max*100:0)+'%';if(top)top.hidden=h.scrollTop<600;}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  // next-section links
+  var links=[].slice.call(document.querySelectorAll('.toc a'));
+  links.forEach(function(a,i){var sec=document.querySelector(a.getAttribute('href'));if(!sec)return;var n=links[i+1];
+    var d=document.createElement('div');d.className='next';
+    d.innerHTML=n?'<a href="'+n.getAttribute('href')+'"></a>':'<a href="#top">Back to the top ↑</a>';
+    if(n)d.firstChild.textContent='Next: '+n.textContent+' →';sec.appendChild(d);});
+  // keep active menu item visible on mobile
+  var toc=document.querySelector('.toc');
+  if(toc&&'MutationObserver' in window){new MutationObserver(function(){var on=toc.querySelector('a.on');if(on&&toc.scrollWidth>toc.clientWidth){toc.scrollTo({left:on.offsetLeft-20,behavior:'smooth'});}}).observe(toc,{subtree:true,attributes:true,attributeFilter:['class']});}
+})();
