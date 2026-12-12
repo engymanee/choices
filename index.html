@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Choices</title>
+<meta name="claude:search" content="A portfolio case study page about designing a two-piece laser-cut tree for a museum exhibit on the choices that shape us. It walks through design iterations, generative code, the exhibit and plaque, reflection, and links to formative education. Warm cream page with serif headings and a faded leafy tree illustration.">
+<meta content="Case study: designing a laser-cut tree and an exhibition about the choices that shape us. Design process, making, reflection and formative education." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="hero">
+<img alt="" aria-hidden="true" class="hero-tree" src="images/tree-with-leaves.svg"/>
+
+<div class="wrap">
+<p class="eyebrow">Case study · Exhibition design · Digital fabrication · Formative education</p>
+<h1>What are we becoming, <em>together?</em></h1>
+<p class="lede">An exhibition about the choices that shape us. Visitors move through three hands-on exhibits: a flower bed, a puzzle and a tree. On the tree they hang a leaf naming a choice they have made, or hope to make. This is the story of how we designed and built it, what we learned, and why it matters for education that forms people as well as informs them.</p>
+<dl class="facts">
+<div><dt>Team</dt><dd>Rena, Josh and Manee</dd></div>
+<div><dt>Context</dt><dd>Design of Formative Experiences, Boston College, Fall 2026</dd></div>
+<div><dt>Tools</dt><dd>Python (generative geometry), SVG, laser cutter, Gemini and Claude as AI partners</dd></div>
+<div><dt>Output</dt><dd>A three-part exhibit: a flower bed of origami flowers with value tags, a jigsaw puzzle, and laser-cut trees for hanging leaves, plus an A3 plaque and signs</dd></div>
+</dl>
+</div>
+</header>
+<nav aria-label="Sections" class="toc wrap">
+<a href="#challenge">Challenge</a><a href="#process">Design process</a><a href="#team">How we worked</a><a href="#exhibition">The exhibit</a><a href="#formative">Formative education</a><a href="#reflection">Reflection</a>
+</nav>
+<main class="wrap">
+<section id="challenge">
+<h2>The challenge</h2>
+<p>The course asked us to curate a museum exhibit about formation: how people become who they are. We built a small garden of three encounters that move a visitor from noticing, to connecting, to choosing.</p>
+<div class="three">
+<div><h3>1 · The Flower Bed</h3><p>Visitors write the value that makes them stand out on a paper flower and plant it among origami tulips.</p></div>
+<div><h3>2 · The Jigsaw Garden</h3><p>A puzzle of garden scenes. Each piece carries a value, printed or written in by visitors, and together they make one garden.</p></div>
+<div><h3>3 · The Trees</h3><p>Laser-cut trees where visitors hang a leaf naming a choice they have made, or hope to make.</p></div>
+</div>
+<p>Each piece had to be hands-on, readable in seconds, sturdy enough for many visitors, and made by us in the maker space with the materials we actually had. The sections below follow how we designed and built all three, with the most detail on the tree, the piece that changed the most.</p>
+<figure class="wide">
+<img alt="Line drawing of the original prototype: two tree halves that slot together and a round base" src="images/prototype.jpg"/>
+<figcaption>Starting point: Rena's prototype tree file. Two halves cross through each other on a round base.</figcaption>
+</figure>
+</section>
+<section id="process">
+<h2>Design process</h2>
+<p>Our process ran on two levels: the idea for the whole exhibit, and the making of each piece.</p>
+<h3>From one puzzle to three encounters</h3>
+<figure class="wide"><img src="images/brainstorm-board.jpg" alt="Our Freeform brainstorm board: a central bubble reading Play and Puzzles Exhibit, linked to inspiration, research, questions, feedback, handwritten notes on why puzzles are a powerful idea, and the words finding yourself"><figcaption>Our brainstorm board. Below, we zoom into each part of it.</figcaption></figure>
+<p>We started with a single idea, written in the middle of our shared Freeform board: a <em>Play and Puzzles Exhibit</em>. Around it we pinned what we were drawing on: play tools that mix physical and digital pieces (Osmo, Yoto, Tonies), open-ended building sets like Rigamajig, Alexander Calder's sculptures, and research literature.</p>
+<div class="zooms">
+<figure class="zoom"><img src="images/bs-tools.jpg" alt="Board detail: existing play tools that mix digital and physical artefacts, Osmo, Yoto and Tonies"><figcaption>Play tools that mix digital and physical.</figcaption></figure>
+<figure class="zoom"><img src="images/bs-materials.jpg" alt="Board detail: possible inspiration, Rigamajig and Alexander Calder"><figcaption>Inspiration: Rigamajig and Calder.</figcaption></figure>
+</div>
+<p>Then we asked ourselves how a puzzle is a powerful idea, and wrote down three answers:</p>
+<div class="zoom-row">
+<ul>
+<li><strong>It is personally useful.</strong> We meet puzzles every day: we are always problem-solving and working out how to fit things into place.</li>
+<li><strong>It connects disciplines.</strong> Puzzles link art, science, engineering, maths, communication and language, and social-emotional learning.</li>
+<li><strong>It builds on intuitive knowledge.</strong> Even before reading or formal education, people can learn to put a puzzle together.</li>
+</ul>
+<figure class="zoom"><img src="images/bs-powerful.jpg" alt="Board detail: handwritten notes on how a puzzle is a powerful idea, listing three reasons"><figcaption>"How is this a powerful idea?"</figcaption></figure>
+</div>
+<p>Our first plan was one big floor puzzle, a single picture on the theme of big decisions. Then the questions on the board started to pull the idea apart. Who is the audience? Do we look at play through one subject, or none? How do we make it accessible? Beside them, someone wrote two words: <em>finding yourself</em>.</p>
+<div class="zooms">
+<figure class="zoom"><img src="images/bs-bigpuzzle.jpg" alt="Board detail: handwritten note reading 1 big puzzle, like a floor puzzle, 1 picture on the theme of big decisions"><figcaption>The first plan: one big floor puzzle.</figcaption></figure>
+<figure class="zoom"><img src="images/bs-questions.jpg" alt="Board detail: questions about audience, how to conceptualise play, and accessibility, next to the handwritten words finding yourself"><figcaption>The questions, and "finding yourself".</figcaption></figure>
+</div>
+<p>Feedback on the puzzle pushed us further. It raised colours, scale and size, and suggested write-in answers with a dry-erase area, which later became the blank labels on our remade puzzle. It also left us with the question that became our theme: <em>how do we make choices, and how do we make choices when we don't know what the options are?</em></p>
+<div class="zooms">
+<figure class="zoom"><img src="images/bs-feedback.jpg" alt="Board detail: feedback on the final puzzle, colours, write-in answers with a dry erase area, size and scale, and the question how do we make choices when we don't know what the options are"><figcaption>Feedback, and the question that became our theme.</figcaption></figure>
+</div>
+<p>A single puzzle could show how many parts make a whole. It couldn't let a visitor find which value is theirs, or act on it. So the one idea grew into three steps, each with its own verb:</p>
+<ol class="steps">
+<li><b>Notice</b><span><strong>The flower bed</strong> asks what makes <em>you</em> stand out: "What value do you have that makes you stand out as an individual in the world?"</span></li>
+<li><b>Connect</b><span><strong>The puzzle</strong> shows that many values, and many people, make one garden.</span></li>
+<li><b>Choose</b><span><strong>The tree</strong> turns a value into a choice, and leaves it for the next visitor.</span></li>
+</ol>
+<p>A garden tied the three together. A rose offers nectar, a tree shelters birds, and a garden takes shape from what each living thing brings. That became the opening idea of our plaque. Walking from flower, to garden, to tree, a visitor moves from "finding yourself", to "us", to "what will I choose?"</p>
+
+<h3>The flower bed: a garden visitors plant</h3>
+<p>We built a raised bed from a laser-cut wooden box with finger joints, filled it with foam blocks, and spread brown "soil" over the top. A couple of pipe-cleaner earthworms add a bit of play. Origami tulips, each folded with its own stem and leaf, were planted first. Then the bed is handed over to visitors. On the table in front are blank paper flowers, wooden dowels and markers. A visitor writes the value that makes them stand out, such as "Cheerful!" or "Curiosity", mounts it on a dowel and plants it. The bed is designed to start nearly bare and fill up as visitors arrive, so every garden looks different.</p>
+<div class="pair">
+<figure><img src="images/flowerbed-empty-first-puzzle.jpg" alt="An empty raised flower bed of brown foam soil in a wooden box, under a sign asking what value makes you stand out"><figcaption>Before visitors: the bare bed under its question.</figcaption></figure>
+<figure><img src="images/flowerbed-planted.jpg" alt="The flower bed planted with origami tulips and paper flowers on dowels, with blank flowers and markers in front"><figcaption>Planted: origami tulips, visitors' value flowers, and blank flowers waiting.</figcaption></figure>
+</div>
+<div class="pair">
+<figure><img src="images/origami-folding.jpg" alt="Two pairs of hands folding pink origami paper together"><figcaption>Folding tulips together.</figcaption></figure>
+<figure><img src="images/origami-tulips.jpg" alt="A row of pink and coral origami tulips with green stems and leaves"><figcaption>A batch of tulips ready for the bed.</figcaption></figure>
+</div>
+
+<h3>The puzzle: drenched, then remade</h3>
+<p>The first puzzle was printed on paper: watercolour garden scenes of flowers, bees, the sun, birds, and a tree with an apple, with a value handwritten on each piece, such as "hope" and "curiosity". The week before the exhibit, those pieces were drenched in water and ruined.</p>
+<p>Josh remade the whole set, and the accident made the design better. The new pieces are sturdy, with a rigid backing and a glossy finish. Some carry printed values (Hope, Curiosity, Generosity, Discovery). Others have a blank dry-erase label, so visitors can write a value of their own and wipe it clean for the next person. The puzzle became tougher, reusable, and open to values we hadn't thought of. Its sign welcomes visitors to the <em>Jigsaw Garden</em>: there are many parts to a garden, and many parts of ourselves. It asks which values would make up a garden of "you", and whether the different materials change how you see the finished puzzle.</p>
+<div class="pair">
+<figure><img src="images/flowerbed-front.jpg" alt="Paper puzzle pieces with watercolour garden scenes and handwritten values on a table"><figcaption>Version 1: paper pieces with handwritten values, before the water.</figcaption></figure>
+<figure><img src="images/puzzle-jigsaw-garden.jpg" alt="Sturdy glossy puzzle pieces with printed values and blank dry-erase labels beside a Welcome to the Jigsaw Garden sign"><figcaption>Version 2: the remade Jigsaw Garden, with dry-erase labels and markers.</figcaption></figure>
+</div>
+
+<h3>The tree: four changes of direction</h3>
+<p>The tree changed most. Its design changed direction four times. Each change came from someone saying, honestly, "that's not it", or from a hard limit in the material.</p>
+<ol class="timeline">
+<li>
+<h3>Dream big: a five-foot tree</h3>
+<p>Our first brief for the tree was ambitious. We wanted a tree at least 5 ft tall, cut from 18 × 14 in sheets, interlocking, with a four-piece base, many more hanging holes, and branches that droop downward. The first version came out narrow and weeping.</p>
+<figure><img alt="Render of a tall, narrow, weeping version of the tree" src="images/v1-5ft-weeping.jpg"/><figcaption>Version 1: tall, narrow, weeping.</figcaption></figure>
+</li>
+<li>
+<h3>"We want a healthy-looking tree… and broad"</h3>
+<p>It was technically fine, but it felt sad. We went back to reference images of the tree we were dreaming of: a full, broad crown that feels like shelter. The second version spread wide and needed 17 sheets.</p>
+<div class="pair">
+<figure><img alt="Illustration of a wooden tree hung with many paper leaves" src="images/inspiration-leaf-tree.jpg"/><figcaption>Inspiration <mark class="todo">credit source</mark></figcaption></figure>
+<figure><img alt="Render of a broad five-foot tree" src="images/v2-5ft-broad.jpg"/><figcaption>Version 2: broad, but 17 sheets.</figcaption></figure>
+</div>
+</li>
+<li>
+<h3>The constraint that changed everything</h3>
+<p>Then reality: we had only <strong>two sheets of 25 × 19 in</strong>. We stopped the five-foot plan and went back to a tree we loved, a small two-piece birch tree with dense, coral-like branches. Its whole tree is just two flat pieces that cross. That simplicity was the answer.</p>
+<div class="pair">
+<figure><img alt="Layout of 17 cutting sheets for the five-foot version" src="images/v2-17-sheets.jpg"/><figcaption>What the big tree would have cost: 17 sheets.</figcaption></figure>
+<figure><img alt="Photo of a small laser-cut birch tree made of two crossing pieces" src="images/reference-small-tree.jpg"/><figcaption>The reference that reset the direction.</figcaption></figure>
+</div>
+</li>
+<li>
+<h3>Fuller, lower, a hole at every tip</h3>
+<p>Then came rounds of small, specific feedback: more branches; some branches pointing diagonally down; more holes; a hole at <em>every</em> branch tip; one inch shorter. Each round made the tree more generous to the people who would use it.</p>
+<figure class="wide"><img alt="Final design: the two tree halves flat and assembled" src="images/final-two-piece.jpg"/><figcaption>Final: about 23¼ × 18 in, two pieces, 168 hanging holes, and every branch ends in a bud with a hole.</figcaption></figure>
+</li>
+</ol>
+</section>
+<section id="team">
+<h2>How we worked</h2>
+<p>We were three people with different strengths and busy schedules, and we shared the work like this.</p>
+<h3>Who did what</h3>
+<div class="three">
+<div><h3>Manee</h3><p>Proposal draft, the tree design and laser cutting (three trees), the leaves for hanging, plaque and sign text.</p></div>
+<div><h3>Rena</h3><p>The first tree prototype file, early laser cuts, origami flowers, and printing the A3 plaque.</p></div>
+<div><h3>Josh</h3><p>Our shared brainstorm board, the flower bed, the jigsaw puzzle and its sign, and planning how the exhibit would be shown.</p></div>
+</div>
+
+
+</section>
+<section id="exhibition">
+<h2>The exhibit: three encounters</h2>
+<p>On exhibit day the three pieces were laid out together, each with its own sign, and pens and markers ready for visitors.</p>
+<figure class="wide"><img src="images/exhibit-overview.jpg" alt="The full exhibit: laser-cut trees with paper leaves on a table at left, the plaque on a black screen in the centre, and the flower bed with its sign at right"><figcaption>Exhibit day: the trees with leaves, ribbons and twine (left), the plaque (centre), and the flower bed (right).</figcaption></figure>
+<figure class="wide"><img src="images/exhibit-team-day.jpg" alt="The three of us smiling in front of the exhibit: laser-cut trees with paper leaves at left, the Jigsaw Garden puzzle in the centre under the plaque and origami cranes, and the flower bed full of visitors' value flowers at right"><figcaption>Rena, Josh and Manee with the finished exhibit: trees, Jigsaw Garden, plaque and a flower bed full of visitors' values.</figcaption></figure>
+<div class="three">
+<div><h3>The Flower Bed</h3><p>"What value do you have that makes you stand out as an individual in the world?" Visitors answer on a paper flower and plant it.</p></div>
+<div><h3>The Jigsaw Garden</h3><p>Visitors fit pieces together into a garden scene, choosing printed values or writing their own on dry-erase labels. No piece is the whole picture on its own.</p></div>
+<div><h3>The Trees</h3><p>Take a leaf, write a choice, hang it anywhere. Three laser-cut trees, each changing with every visitor.</p></div>
+</div>
+<div class="pair">
+<figure><img src="images/tree-leaves-cut.jpg" alt="Stacks of paper leaves in autumn colours and many shapes, each with a small hole"><figcaption>Leaves for the trees: maple, oak and ginkgo shapes in autumn colours, each with a hole for tying.</figcaption></figure>
+<figure><img src="images/tree-ribbons-twine.jpg" alt="Bundles of coloured organza ribbon and jute twine"><figcaption>Organza ribbons and jute twine to tie leaves to the branches.</figcaption></figure>
+</div>
+<h3>The plaque</h3>
+<p>The A3 plaque went through its own small design process. We fixed a stray line and a sentence that trailed off. When we realised the topic is really <em>choices</em> more than values, we changed the focus to match. Finally a faded image of our own tree went behind the text, grown back in leaves.</p>
+<div class="pair">
+<figure><img alt="The final tree design drawn with green leaves hanging from every hole" src="images/tree-with-leaves.jpg"/><figcaption>The plaque's background: our cut design, in leaf.</figcaption></figure>
+<figure><img src="images/plaque-printing.jpg" alt="The plaque coming out of a large-format Epson printer"><figcaption>The plaque coming off the large-format printer.</figcaption></figure>
+<figure><img src="images/exhibit-printed-plaque.jpg" alt="The printed exhibition plaque held up in the print room"><figcaption>Printed and ready to hang.</figcaption></figure>
+</div>
+<div class="try" id="try">
+<p class="eyebrow">Try it yourself</p>
+<h3 class="try-h">Add your own piece to the exhibit</h3>
+<p class="try-lede">On exhibit day, visitors added to all three pieces. Pick one and add yours. What you add stays only in your browser, so nobody else sees it.</p>
+<div class="tabs" role="tablist">
+<button role="tab" class="tab on" aria-selected="true" data-p="bed">The Flower Bed</button><button role="tab" class="tab" aria-selected="false" data-p="puz">The Jigsaw Garden</button><button role="tab" class="tab" aria-selected="false" data-p="tree">The Tree</button>
+</div>
+<div class="panel" id="p-bed" role="tabpanel">
+<div class="try-text">
+<h4>Plant a value</h4>
+<p>What value do you have that makes you stand out as an individual in the world? Write it on a flower and plant it in the bed.</p>
+<form data-kind="bed" autocomplete="off"><label class="sr" for="in-bed">Your value</label><input id="in-bed" maxlength="18" placeholder="e.g. Kindness" required>
+<div class="swatches"><button type="button" class="sw on" data-c="#E58FB0" aria-label="Pink"></button><button type="button" class="sw" data-c="#F08A5D" aria-label="Coral"></button><button type="button" class="sw" data-c="#A88BE0" aria-label="Purple"></button><button type="button" class="sw" data-c="#F2C14E" aria-label="Yellow"></button></div>
+<button class="btn" type="submit">Plant my flower</button></form>
+<button class="linkbtn clear" type="button" hidden>Clear my flowers</button>
+</div>
+<div class="stage bed-stage" aria-live="polite"><div class="bed"></div></div>
+</div>
+<div class="panel" id="p-puz" role="tabpanel" hidden>
+<div class="try-text">
+<h4>Finish the garden</h4>
+<p>There are many parts to a garden, and many parts of ourselves. Some pieces already carry a value. Write your own on the blank pieces until your garden of "you" is complete.</p>
+<form data-kind="puz" autocomplete="off"><label class="sr" for="in-puz">Your value</label><input id="in-puz" maxlength="14" placeholder="e.g. Patience" required>
+<button class="btn" type="submit">Place my piece</button></form>
+<p class="done-msg" hidden>Your garden is complete. Which of these values feels most like you?</p>
+<button class="linkbtn clear" type="button" hidden>Start again</button>
+</div>
+<div class="stage puz-stage" aria-live="polite"><div class="puz"></div></div>
+</div>
+<div class="panel" id="p-tree" role="tabpanel" hidden>
+<div class="try-text">
+<h4>Hang a leaf</h4>
+<p>Write a choice you have made, or one you will make this week, and hang it on the tree.</p>
+<form data-kind="tree" autocomplete="off"><label class="sr" for="in-tree">Your choice</label><input id="in-tree" maxlength="40" placeholder="e.g. Call my grandmother" required>
+<div class="swatches"><button type="button" class="sw leafsw on" data-c="#C9772F" aria-label="Orange"></button><button type="button" class="sw leafsw" data-c="#D8A93B" aria-label="Gold"></button><button type="button" class="sw leafsw" data-c="#8C3B2E" aria-label="Red"></button><button type="button" class="sw leafsw" data-c="#5E7F3F" aria-label="Green"></button></div>
+<button class="btn" type="submit">Hang my leaf</button></form>
+<button class="linkbtn clear" type="button" hidden>Take my leaves down</button>
+</div>
+<div class="stage tree-stage" aria-live="polite"><img src="images/tree-bare.svg" alt="" aria-hidden="true"></div>
+</div>
+</div>
+</section>
+<section id="formative">
+<h2>Link to formative education</h2>
+<p>This exhibit was created for <em>Design of Formative Experiences</em> (FORM7210/8840, Boston College, Fall 2026, Prof. Marina Bers). The course asks how design and technology can support experiences that shape who people become, not only what they know. These are the ideas from the course that shaped our choices most:</p>
+<div class="map">
+<article>
+<h3>Choices of conduct</h3>
+<p class="src">Positive Technological Development (Bers, Strawhacker &amp; Vizner, 2018)</p>
+<p>PTD frames technology experiences around six Cs, and one of them is <em>choices of conduct</em>. Our whole exhibit grew out of that C. The leaf prompt asks visitors to name a choice they have made, or one they will make this week.</p>
+</article>
+<article>
+<h3>A palette of virtues</h3>
+<p class="src">Bers (2022), Beyond Coding</p>
+<p>Values aren't a fixed list handed down. People pick and mix them, the way an artist picks colours. The flower bed and puzzle each give visitors a value to look at, and the tree asks them to turn it into a choice of their own.</p>
+</article>
+<article>
+<h3>Encounter, not instruction</h3>
+<p class="src">Buber (1937), I and Thou</p>
+<p>Formation happens in relationship. Each leaf is written by one visitor and read by the next. The tree is a place where strangers meet through what they hope for, and the closing questions use "we" and "together" on purpose.</p>
+</article>
+<article>
+<h3>Objects to think with</h3>
+<p class="src">Papert (1980), "The Gears of My Childhood"</p>
+<p>Papert's gears became a way for a child to think. We wanted the tree, the flower and the puzzle piece to work the same way: ordinary natural objects that carry an idea about how a person grows.</p>
+</article>
+
+
+
+
+</div>
+<h3>From course to exhibit</h3>
+<ul class="ticks">
+<li><strong>Nov 4:</strong> group proposal for the museum exhibit</li>
+<li><strong>Nov 11–18:</strong> prototyping in the maker space</li>
+<li><strong>Dec 2:</strong> setting up and internal testing</li>
+<li><strong>Dec 9:</strong> museum exhibit opens.</li>
+</ul>
+</section>
+<section id="reflection">
+<h2>Reflection</h2>
+<h3>What happened on the day</h3>
+<p>Visitors responded most to how the exhibit looked and how it grew. Some said they could happily buy one of the trees and take it home as a decoration. People loved that they were adding to something, and that it kept looking nicer as they did. The flower bed filled up flower by flower, and every addition made the garden richer. That was the idea working as we hoped: many small choices adding up to something shared.</p>
+<h3>What we would do better next time</h3>
+<ul>
+<li><strong>Make adding easier.</strong> Sticking the paper flowers onto their sticks and tying the cut-out leaves onto the tree took more effort than it should. The easier it is to add, the more people take part.</li>
+<li><strong>Let the exhibit tell its own story.</strong> The flow from flower bed, to puzzle, to tree was very clear in our heads. A few visitors asked what connected the three. We could explain it, but a museum exhibit should speak for itself, without us standing beside it. Next time we would build the connection into the space, through signs, layout or a shared thread running through all three.</li>
+</ul>
+<div class="reflect">
+<article>
+<h3>One idea, three encounters</h3>
+<p>We started with one floor puzzle about big decisions. Our questions showed one object couldn't carry it, so it grew into a flower bed, a puzzle and a tree.</p>
+</article>
+<article>
+<h3>Leave room to act</h3>
+<p>The flower bed started bare on purpose and became beautiful only as visitors planted their values. People loved adding most.</p>
+</article>
+<article>
+<h3>Setbacks and limits helped</h3>
+<p>The drenched puzzle came back sturdier, with dry-erase labels. Two sheets gave the tree one clear, healthy form that says hope.</p>
+</article>
+<article>
+<h3>Small asks, shared roles, AI</h3>
+<p>Short, honest feedback drove our best changes, and we stepped in for each other. Gemini and Claude drafted; we made the calls.</p>
+</article>
+</div>
+<details class="refs" open>
+<summary>References</summary>
+<ul>
+
+
+<li>Bers, M. U. (2022). <em>Beyond coding: How children learn human values through programming</em>. The MIT Press.</li>
+
+
+<li>Bers, M. U., Strawhacker, A. L., &amp; Vizner, M. (2018). The design of early childhood makerspaces to support Positive Technological Development: Two case studies. <em>Library Hi Tech</em>. https://doi.org/10.1108/LHT-06-2017-0112</li>
+<li>Buber, M. (1937). <em>I and Thou</em> (Part 1).</li>
+
+<li>Papert, S. (1980). The gears of my childhood. In <em>Mindstorms: Children, computers, and powerful ideas</em>.</li>
+
+
+
+
+</ul>
+</details>
+</section>
+</main>
+<footer class="wrap"><p>© 2026 Manee, Rena and Josh.</p></footer>
+<div class="lb" id="lb" hidden><button class="lb-x" aria-label="Close">×</button><img alt=""><p></p></div>
+<script src="app.js"></script>
+</body>
+</html>
