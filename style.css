@@ -234,3 +234,5 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:15px}
 .timeline.compact img{height:170px;object-fit:contain;background:#fff;padding:6px}
 .timeline.compact figcaption{font-size:13.5px;margin-top:4px}
 .pair figure img{max-height:340px;object-fit:cover}
+.wordmark{font:600 clamp(20px,2.4vw,26px)/1 'Fraunces',Georgia,serif;text-transform:uppercase;letter-spacing:.42em;margin:0 0 6px;display:inline-flex;align-items:center;gap:14px;background:linear-gradient(90deg,#D9789B,#5E9BC2 45%,#2F6B4A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.wordmark::after{content:"";width:56px;height:2px;background:linear-gradient(90deg,#2F6B4A,transparent)}
