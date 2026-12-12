@@ -236,3 +236,12 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:15px}
 .pair figure img{max-height:340px;object-fit:cover}
 .wordmark{font:600 clamp(20px,2.4vw,26px)/1 'Fraunces',Georgia,serif;text-transform:uppercase;letter-spacing:.42em;margin:0 0 6px;display:inline-flex;align-items:center;gap:14px;background:linear-gradient(90deg,#D9789B,#5E9BC2 45%,#2F6B4A);-webkit-background-clip:text;background-clip:text;color:transparent}
 .wordmark::after{content:"";width:56px;height:2px;background:linear-gradient(90deg,#2F6B4A,transparent)}
+/* hero buttons fix */
+.cta{gap:14px;margin:28px 0 8px}
+.cta .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;font:600 16px/1 'Work Sans',sans-serif;letter-spacing:.01em;white-space:nowrap;text-decoration:none}
+.cta .btn,.cta .btn:visited,.cta .btn:hover,.cta .btn:focus,.cta .btn:active{color:#fff}
+.cta .btn:hover{background:#24543A}
+.cta .btn.ghost,.cta .btn.ghost:visited{color:var(--accent);background:rgba(255,255,255,.7)}
+.cta .btn.ghost:hover,.cta .btn.ghost:focus,.cta .btn.ghost:active{color:#fff;background:var(--accent)}
+.cta .btn:focus-visible{outline:3px solid rgba(47,107,74,.35);outline-offset:3px}
+@media (max-width:520px){.cta .btn{flex:1 1 100%}}
